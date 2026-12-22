@@ -9,7 +9,7 @@ arm_pytorch_utilities==0.5.0
 asttokens==3.0.2
 attrs==26.1.0
 av==15.1.0
-black==26.3.1
+black==26.10.1
 blinker==1.9.0
 casadi==3.8.1
 certifi==2026.7.22
